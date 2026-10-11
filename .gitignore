@@ -81,3 +81,13 @@ outputs/
 .idea/
 .DS_Store
 Thumbs.db
+
+# PPT / large binary files not needed in repo
+*.pptx
+
+# Reference notebooks that are not part of the project code
+skin_lesion_ensemble_classification.ipynb
+
+# Duplicate notebook accidentally placed in src/
+src/DermaSense_Colab.ipynb
+
