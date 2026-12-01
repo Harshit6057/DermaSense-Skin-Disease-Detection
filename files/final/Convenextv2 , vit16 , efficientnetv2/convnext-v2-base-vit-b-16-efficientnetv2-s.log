@@ -1,0 +1,145 @@
+8.5s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+8.5s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+8.5s 3 0.00s - to python to disable frozen modules.
+8.5s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+9.2s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+9.2s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+9.2s 7 0.00s - to python to disable frozen modules.
+9.2s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+17.5s 9 Device: cuda
+17.5s 10 GPU: Tesla T4 | VRAM 15.6 GB
+22.8s 11 Note: you may need to restart the kernel to use updated packages.
+34.6s 12 helpers ready  | META_DIM = 12
+34.8s 13 Attached inputs:
+34.8s 14 /kaggle/input/datasets
+35.9s 15 Using metadata: /kaggle/input/datasets/kmader/skin-cancer-mnist-ham10000/HAM10000_metadata.csv
+35.9s 16 jpg files found: 10015
+36.0s 17 ISIC 2019 not attached -> training on HAM10000 only (add it for the biggest gain).
+36.0s 18 HAM train=8012  extra=0  val=979  test=1024
+109.0s 19 Cached 10015 images  3.08 GB  in 73s
+109.0s 20 final train size: 8012 | class counts: {'AKIEC': np.int64(261), 'BCC': np.int64(403), 'BKL': np.int64(896), 'DF': np.int64(91), 'MEL': np.int64(892), 'NV': np.int64(5354), 'VASC': np.int64(115)}
+109.0s 21 class loss weights: {'AKIEC': np.float64(1.11), 'BCC': np.float64(0.89), 'BKL': np.float64(0.6), 'DF': np.float64(1.88), 'MEL': np.float64(0.6), 'NV': np.float64(0.25), 'VASC': np.float64(1.67)}
+109.1s 22 ready
+109.2s 23 
+109.2s 24 ========================================================================
+109.2s 25 convnextv2_base (convnextv2_base.fcmae_ft_in22k_in1k)  img=288  epochs=25
+109.2s 26 ========================================================================
+110.7s 27 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+110.7s 28 
+110.7s 29 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+512.9s 30 ep 01/25  loss=1.2362  acc=0.7926  macroRecall=0.6030  mF1=0.5823  AUC=0.9415  mel=0.519  score=0.6978  396s  <- best
+884.9s 31 ep 02/25  loss=0.6757  acc=0.8223  macroRecall=0.6719  mF1=0.6662  AUC=0.9603  mel=0.528  score=0.7471  372s  <- best
+1256.1s 32 ep 03/25  loss=0.5495  acc=0.8386  macroRecall=0.6887  mF1=0.7136  AUC=0.9693  mel=0.528  score=0.7637  371s  <- best
+1627.7s 33 ep 04/25  loss=0.4468  acc=0.8590  macroRecall=0.7300  mF1=0.7550  AUC=0.9712  mel=0.575  score=0.7945  372s  <- best
+1998.8s 34 ep 05/25  loss=0.3919  acc=0.8652  macroRecall=0.7798  mF1=0.7946  AUC=0.9718  mel=0.585  score=0.8225  371s  <- best
+2368.8s 35 ep 06/25  loss=0.3306  acc=0.8652  macroRecall=0.7644  mF1=0.7842  AUC=0.9718  mel=0.547  score=0.8148  370s
+2739.2s 36 ep 07/25  loss=0.2942  acc=0.8560  macroRecall=0.7787  mF1=0.7855  AUC=0.9714  mel=0.566  score=0.8174  370s
+3108.8s 37 ep 08/25  loss=0.2451  acc=0.8509  macroRecall=0.7560  mF1=0.7776  AUC=0.9718  mel=0.566  score=0.8035  370s
+3478.2s 38 ep 09/25  loss=0.2205  acc=0.8641  macroRecall=0.7765  mF1=0.7965  AUC=0.9739  mel=0.585  score=0.8203  369s
+3847.6s 39 ep 10/25  loss=0.1970  acc=0.8621  macroRecall=0.7713  mF1=0.7868  AUC=0.9746  mel=0.575  score=0.8167  369s
+4217.6s 40 ep 11/25  loss=0.1958  acc=0.8509  macroRecall=0.7444  mF1=0.7721  AUC=0.9735  mel=0.538  score=0.7976  370s
+4587.3s 41 ep 12/25  loss=0.1606  acc=0.8478  macroRecall=0.7447  mF1=0.7728  AUC=0.9727  mel=0.528  score=0.7963  370s
+4956.6s 42 ep 13/25  loss=0.1322  acc=0.8468  macroRecall=0.7357  mF1=0.7672  AUC=0.9716  mel=0.528  score=0.7912  369s
+4956.6s 43 early stop (patience=8)
+5116.9s 44 [convnextv2_base] VAL  TTAx8: acc=0.8611  macroRecall=0.7673  mF1=0.7799  AUC=0.9722  mel=0.575
+5116.9s 45 [convnextv2_base] TEST TTAx8: acc=0.8467  macroRecall=0.7604  mF1=0.7607  AUC=0.9720  mel=0.565
+5117.3s 46 
+5117.3s 47 ========================================================================
+5117.3s 48 vit_base (vit_base_patch16_224.augreg_in21k_ft_in1k)  img=224  epochs=25
+5117.3s 49 ========================================================================
+5223.1s 50 ep 01/25  loss=1.5985  acc=0.7518  macroRecall=0.6121  mF1=0.5687  AUC=0.9483  mel=0.519  score=0.6819  99s  <- best
+5320.9s 51 ep 02/25  loss=0.8346  acc=0.8264  macroRecall=0.7419  mF1=0.7395  AUC=0.9667  mel=0.736  score=0.7841  98s  <- best
+5417.8s 52 ep 03/25  loss=0.5842  acc=0.8325  macroRecall=0.7366  mF1=0.7277  AUC=0.9705  mel=0.651  score=0.7846  97s  <- best
+5514.8s 53 ep 04/25  loss=0.5190  acc=0.8345  macroRecall=0.7638  mF1=0.7579  AUC=0.9728  mel=0.660  score=0.7991  97s  <- best
+5611.9s 54 ep 05/25  loss=0.4531  acc=0.8407  macroRecall=0.7665  mF1=0.7614  AUC=0.9712  mel=0.604  score=0.8036  97s  <- best
+5708.3s 55 ep 06/25  loss=0.3730  acc=0.8498  macroRecall=0.7883  mF1=0.7722  AUC=0.9732  mel=0.632  score=0.8191  96s  <- best
+5804.9s 56 ep 07/25  loss=0.3452  acc=0.8570  macroRecall=0.7884  mF1=0.7783  AUC=0.9742  mel=0.642  score=0.8227  97s  <- best
+5901.5s 57 ep 08/25  loss=0.2896  acc=0.8601  macroRecall=0.7867  mF1=0.7791  AUC=0.9748  mel=0.651  score=0.8234  97s  <- best
+5997.2s 58 ep 09/25  loss=0.2628  acc=0.8539  macroRecall=0.7922  mF1=0.7898  AUC=0.9739  mel=0.613  score=0.8231  96s
+6093.2s 59 ep 10/25  loss=0.2471  acc=0.8590  macroRecall=0.7973  mF1=0.7973  AUC=0.9734  mel=0.642  score=0.8282  96s  <- best
+6188.9s 60 ep 11/25  loss=0.2175  acc=0.8631  macroRecall=0.8196  mF1=0.8132  AUC=0.9725  mel=0.660  score=0.8414  96s  <- best
+6284.2s 61 ep 12/25  loss=0.1938  acc=0.8621  macroRecall=0.8041  mF1=0.8098  AUC=0.9719  mel=0.623  score=0.8331  95s
+6379.0s 62 ep 13/25  loss=0.1758  acc=0.8590  macroRecall=0.7844  mF1=0.7948  AUC=0.9711  mel=0.642  score=0.8217  95s
+6473.7s 63 ep 14/25  loss=0.1619  acc=0.8641  macroRecall=0.7966  mF1=0.8054  AUC=0.9701  mel=0.642  score=0.8304  95s
+6568.2s 64 ep 15/25  loss=0.1289  acc=0.8601  macroRecall=0.7741  mF1=0.7882  AUC=0.9697  mel=0.623  score=0.8171  95s
+6662.0s 65 ep 16/25  loss=0.1238  acc=0.8621  macroRecall=0.7799  mF1=0.7945  AUC=0.9689  mel=0.623  score=0.8210  94s
+6755.4s 66 ep 17/25  loss=0.1097  acc=0.8529  macroRecall=0.7674  mF1=0.7817  AUC=0.9684  mel=0.604  score=0.8102  93s
+6848.9s 67 ep 18/25  loss=0.1152  acc=0.8519  macroRecall=0.7876  mF1=0.7975  AUC=0.9689  mel=0.566  score=0.8198  93s
+6942.1s 68 ep 19/25  loss=0.0920  acc=0.8550  macroRecall=0.7864  mF1=0.7967  AUC=0.9697  mel=0.585  score=0.8207  93s
+6942.1s 69 early stop (patience=8)
+6986.2s 70 [vit_base] VAL  TTAx8: acc=0.8621  macroRecall=0.8065  mF1=0.8090  AUC=0.9744  mel=0.632
+6986.2s 71 [vit_base] TEST TTAx8: acc=0.8438  macroRecall=0.7822  mF1=0.7719  AUC=0.9705  mel=0.670
+6986.5s 72 
+6986.5s 73 ========================================================================
+6986.5s 74 effnetv2_s (tf_efficientnetv2_s.in21k_ft_in1k)  img=320  epochs=25
+6986.5s 75 ========================================================================
+7107.2s 76 ep 01/25  loss=1.0570  acc=0.7978  macroRecall=0.6661  mF1=0.6181  AUC=0.9577  mel=0.500  score=0.7319  118s  <- best
+7210.9s 77 ep 02/25  loss=0.6900  acc=0.8223  macroRecall=0.7398  mF1=0.7134  AUC=0.9711  mel=0.632  score=0.7810  104s  <- best
+7314.7s 78 ep 03/25  loss=0.5532  acc=0.8141  macroRecall=0.7392  mF1=0.7153  AUC=0.9720  mel=0.660  score=0.7767  104s
+7416.6s 79 ep 04/25  loss=0.4900  acc=0.8202  macroRecall=0.7013  mF1=0.6958  AUC=0.9753  mel=0.698  score=0.7607  102s
+7517.8s 80 ep 05/25  loss=0.4280  acc=0.8192  macroRecall=0.7315  mF1=0.7038  AUC=0.9757  mel=0.660  score=0.7754  101s
+7618.9s 81 ep 06/25  loss=0.3717  acc=0.8315  macroRecall=0.7339  mF1=0.7171  AUC=0.9767  mel=0.717  score=0.7827  101s  <- best
+7719.6s 82 ep 07/25  loss=0.3410  acc=0.8243  macroRecall=0.7403  mF1=0.7219  AUC=0.9758  mel=0.670  score=0.7823  101s
+7821.3s 83 ep 08/25  loss=0.3101  acc=0.8427  macroRecall=0.7546  mF1=0.7318  AUC=0.9775  mel=0.698  score=0.7986  102s  <- best
+7922.2s 84 ep 09/25  loss=0.2758  acc=0.8386  macroRecall=0.7635  mF1=0.7507  AUC=0.9776  mel=0.783  score=0.8011  101s  <- best
+8022.9s 85 ep 10/25  loss=0.2420  acc=0.8396  macroRecall=0.7482  mF1=0.7385  AUC=0.9786  mel=0.736  score=0.7939  101s
+8123.6s 86 ep 11/25  loss=0.2326  acc=0.8509  macroRecall=0.7513  mF1=0.7524  AUC=0.9792  mel=0.745  score=0.8011  101s  <- best
+8225.3s 87 ep 12/25  loss=0.1945  acc=0.8498  macroRecall=0.7713  mF1=0.7633  AUC=0.9783  mel=0.717  score=0.8106  102s  <- best
+8326.5s 88 ep 13/25  loss=0.1711  acc=0.8488  macroRecall=0.7485  mF1=0.7469  AUC=0.9774  mel=0.698  score=0.7986  101s
+8427.9s 89 ep 14/25  loss=0.1503  acc=0.8539  macroRecall=0.7608  mF1=0.7505  AUC=0.9763  mel=0.651  score=0.8073  101s
+8529.4s 90 ep 15/25  loss=0.1252  acc=0.8539  macroRecall=0.7481  mF1=0.7431  AUC=0.9769  mel=0.642  score=0.8010  101s
+8629.8s 91 ep 16/25  loss=0.1069  acc=0.8580  macroRecall=0.7578  mF1=0.7562  AUC=0.9771  mel=0.623  score=0.8079  100s
+8730.1s 92 ep 17/25  loss=0.0832  acc=0.8621  macroRecall=0.7703  mF1=0.7759  AUC=0.9763  mel=0.632  score=0.8162  100s  <- best
+8832.4s 93 ep 18/25  loss=0.0771  acc=0.8611  macroRecall=0.7636  mF1=0.7702  AUC=0.9757  mel=0.642  score=0.8123  102s
+8935.0s 94 ep 19/25  loss=0.0670  acc=0.8641  macroRecall=0.7601  mF1=0.7681  AUC=0.9756  mel=0.623  score=0.8121  103s
+9036.2s 95 ep 20/25  loss=0.0612  acc=0.8641  macroRecall=0.7622  mF1=0.7687  AUC=0.9758  mel=0.651  score=0.8132  101s
+9136.7s 96 ep 21/25  loss=0.0562  acc=0.8601  macroRecall=0.7539  mF1=0.7634  AUC=0.9754  mel=0.642  score=0.8070  101s
+9236.9s 97 ep 22/25  loss=0.0491  acc=0.8570  macroRecall=0.7510  mF1=0.7606  AUC=0.9753  mel=0.642  score=0.8040  100s
+9337.6s 98 ep 23/25  loss=0.0409  acc=0.8560  macroRecall=0.7532  mF1=0.7632  AUC=0.9752  mel=0.623  score=0.8046  101s
+9437.9s 99 ep 24/25  loss=0.0452  acc=0.8590  macroRecall=0.7550  mF1=0.7655  AUC=0.9752  mel=0.613  score=0.8070  100s
+9538.6s 100 ep 25/25  loss=0.0384  acc=0.8601  macroRecall=0.7541  mF1=0.7655  AUC=0.9752  mel=0.623  score=0.8071  101s
+9538.6s 101 early stop (patience=8)
+9582.8s 102 [effnetv2_s] VAL  TTAx8: acc=0.8693  macroRecall=0.7631  mF1=0.7902  AUC=0.9800  mel=0.651
+9582.8s 103 [effnetv2_s] TEST TTAx8: acc=0.8467  macroRecall=0.7355  mF1=0.7342  AUC=0.9678  mel=0.704
+9583.4s 104 class bias fitted on VAL only: {'AKIEC': np.float64(0.8), 'BCC': np.float64(-0.5), 'BKL': np.float64(0.0), 'DF': np.float64(0.4), 'MEL': np.float64(0.3), 'NV': np.float64(0.0), 'VASC': np.float64(0.0)}
+9583.4s 105 
+9583.4s 106 ========================================================================================================
+9583.4s 107 TEST SET (used once) — TTA x8
+9583.4s 108 ========================================================================================================
+9583.4s 109 model              Accuracy  MacroRec  MacroF1     AUC   AKIEC    BCC    BKL     DF    MEL     NV   VASC
+9583.4s 110 convnextv2_base      0.8467    0.7604   0.7607  0.9720   0.636  0.755  0.648  0.846  0.565  0.939  0.933
+9583.4s 111 vit_base             0.8438    0.7822   0.7719  0.9705   0.758  0.811  0.610  0.846  0.670  0.914  0.867
+9583.4s 112 effnetv2_s           0.8467    0.7355   0.7342  0.9678   0.545  0.774  0.743  0.538  0.704  0.910  0.933
+9583.4s 113 ENSEMBLE (avg)       0.8672    0.7962   0.7891  0.9792   0.606  0.830  0.714  0.846  0.713  0.930  0.933
+9583.4s 114 ENSEMBLE + bias      0.8555    0.7932   0.7741  0.9791   0.727  0.698  0.667  0.846  0.765  0.916  0.933
+9583.4s 115 
+9583.4s 116 Accuracy = weighted recall.  MacroRec = mean of the 7 per-class recalls (= balanced accuracy).
+9584.7s 117 ENSEMBLE (avg)     acc=0.8672 [0.848,0.888]   macroRecall=0.7962 [0.749,0.844]  (95% CI)
+9585.8s 118 ENSEMBLE + bias    acc=0.8555 [0.835,0.877]   macroRecall=0.7932 [0.743,0.840]  (95% CI)
+9585.8s 119 
+9585.8s 120 Variant chosen on validation: ENSEMBLE + bias
+9585.8s 121 precision    recall  f1-score   support
+9585.8s 122 
+9585.8s 123 AKIEC      0.632     0.727     0.676        33
+9585.8s 124 BCC      0.804     0.698     0.747        53
+9585.8s 125 BKL      0.769     0.667     0.714       105
+9585.8s 126 DF      0.786     0.846     0.815        13
+9585.8s 127 MEL      0.579     0.765     0.659       115
+9585.8s 128 NV      0.949     0.916     0.932       690
+9585.8s 129 VASC      0.824     0.933     0.875        15
+9585.8s 130 
+9585.8s 131 accuracy                          0.855      1024
+9585.8s 132 macro avg      0.763     0.793     0.774      1024
+9585.8s 133 weighted avg      0.867     0.855     0.859      1024
+9585.8s 134 
+9593.9s 135 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+9593.9s 136 cells[i][c] = re.sub('\\\\\|', '|', cell)
+9594.0s 137 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+9594.0s 138 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+9594.8s 139 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+9594.9s 140 [NbConvertApp] Writing 276052 bytes to __notebook__.ipynb
+9597.4s 141 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+9598.0s 142 [NbConvertApp] Support files will be in __results___files/
+9598.0s 143 [NbConvertApp] Making directory __results___files
+9598.0s 144 [NbConvertApp] Making directory __results___files
+9598.0s 145 [NbConvertApp] Writing 519592 bytes to __results__.html

@@ -1,0 +1,218 @@
+6.6s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+6.6s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+6.6s 3 0.00s - to python to disable frozen modules.
+6.6s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+7.2s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+7.2s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+7.2s 7 0.00s - to python to disable frozen modules.
+7.2s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+14.2s 9 Device: cuda
+14.2s 10 GPU   : Tesla T4
+14.2s 11 VRAM  : 15.6 GB
+19.2s 12 Installing build dependencies ... [?25l[?25hdone
+19.5s 13 Getting requirements to build wheel ... [?25l[?25hdone
+19.8s 14 Preparing metadata (pyproject.toml) ... [?25l[?25hdone
+20.3s 15 Building wheel for grad-cam (pyproject.toml) ... [?25l[?25hdone
+21.7s 16 Note: you may need to restart the kernel to use updated packages.
+31.8s 17 META_CSV : /kaggle/input/datasets/kmader/skin-cancer-mnist-ham10000/HAM10000_metadata.csv
+31.8s 18 IMG_DIRS : ['/kaggle/input/datasets/kmader/skin-cancer-mnist-ham10000/HAM10000_images_part_1', '/kaggle/input/datasets/kmader/skin-cancer-mnist-ham10000/HAM10000_images_part_2']
+31.8s 19 Output   : /kaggle/working/dermasense_study
+32.0s 20 Total images : 10015
+32.0s 21 Imbalance    : 58x  (nv=6705  df=115)
+32.0s 22 
+32.0s 23 Class counts:
+32.0s 24 AKIEC    327  ###
+32.0s 25 BCC      514  #####
+32.0s 26 BKL     1099  ##########
+32.0s 27 DF       115  #
+32.0s 28 MEL     1113  ###########
+32.0s 29 NV      6705  ###################################################################
+32.0s 30 VASC     142  #
+32.6s 31 Split: train=8012  val=979  test=1024
+32.6s 32 
+32.6s 33 Train class counts (RAW, no oversampling):
+32.6s 34 dx
+32.6s 35 akiec     261
+32.6s 36 bcc       403
+32.6s 37 bkl       896
+32.6s 38 df         91
+32.6s 39 mel       892
+32.6s 40 nv       5354
+32.6s 41 vasc      115
+32.6s 42 
+32.6s 43 class_counts (train): [ 261  403  896   91  892 5354  115]
+32.6s 44 Train DS  : 8012 images
+32.6s 45 Val DS    : 979 images
+32.6s 46 Test DS   : 1024 images
+32.6s 47 Train tfm : 9 ops  Val tfm: 3 ops
+38.6s 48 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+38.6s 49 
+38.6s 50 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+44.4s 51 Output: (2, 7)  Params: 87,702,023
+44.4s 52 Effective-number class weights (beta=0.999):
+44.4s 53 AKIEC   0.9388
+44.4s 54 BCC     0.6502
+44.4s 55 BKL     0.3645
+44.4s 56 DF      2.4792
+44.4s 57 MEL     0.3655
+44.4s 58 NV      0.2168
+44.4s 59 VASC    1.9851
+44.4s 60 Metrics helpers ready.
+44.5s 61 train_experiment() ready.
+44.6s 62 
+44.6s 63 =================================================================
+44.6s 64 Experiment: E0_baseline
+44.6s 65 =================================================================
+46.2s 66 Phase 1 — frozen backbone  trainable: 11,271 / 87,702,023
+683.9s 67 [P1 01/5]  acc=0.7477  mF1=0.4127  bal=0.4212  AUC=0.9133  mel=0.453  df=0.000  vasc=0.167  lr=2.71e-04
+771.6s 68 [P1 02/5]  acc=0.7589  mF1=0.4041  bal=0.3753  AUC=0.9273  mel=0.264  df=0.000  vasc=0.167  lr=1.97e-04
+858.9s 69 [P1 03/5]  acc=0.7681  mF1=0.4607  bal=0.4140  AUC=0.9316  mel=0.321  df=0.091  vasc=0.250  lr=1.04e-04
+946.5s 70 [P1 04/5]  acc=0.7712  mF1=0.4841  bal=0.4357  AUC=0.9318  mel=0.368  df=0.091  vasc=0.333  lr=2.96e-05
+1036.5s 71 [P1 05/5]  acc=0.7712  mF1=0.4891  bal=0.4355  AUC=0.9322  mel=0.368  df=0.091  vasc=0.333  lr=1.00e-06
+1036.7s 72 Phase 2 — all layers  trainable: 87,702,023
+1254.8s 73 [P2 01/15]  acc=0.8243  mF1=0.6543  bal=0.6245  AUC=0.9619  mel=0.472  df=0.273  vasc=0.917  lr=9.05e-06
+1461.2s 74 [P2 02/15]  acc=0.8488  mF1=0.7162  bal=0.6686  AUC=0.9697  mel=0.509  df=0.364  vasc=1.000  lr=6.58e-06
+1667.7s 75 [P2 03/15]  acc=0.8417  mF1=0.6891  bal=0.6366  AUC=0.9718  mel=0.538  df=0.364  vasc=0.750  lr=3.52e-06
+1873.7s 76 [P2 04/15]  acc=0.8509  mF1=0.7109  bal=0.6615  AUC=0.9736  mel=0.509  df=0.364  vasc=0.917  lr=1.05e-06
+2080.1s 77 [P2 05/15]  acc=0.8529  mF1=0.7158  bal=0.6747  AUC=0.9747  mel=0.538  df=0.364  vasc=0.917  lr=1.00e-05
+2286.3s 78 [P2 06/15]  acc=0.8488  mF1=0.6903  bal=0.6403  AUC=0.9742  mel=0.528  df=0.273  vasc=0.917  lr=9.05e-06
+2492.6s 79 [P2 07/15]  acc=0.8631  mF1=0.7401  bal=0.7004  AUC=0.9755  mel=0.594  df=0.364  vasc=0.917  lr=6.58e-06
+2699.0s 80 [P2 08/15]  acc=0.8550  mF1=0.7272  bal=0.6811  AUC=0.9764  mel=0.566  df=0.364  vasc=0.917  lr=3.52e-06
+2905.3s 81 [P2 09/15]  acc=0.8601  mF1=0.7410  bal=0.7007  AUC=0.9785  mel=0.632  df=0.455  vasc=0.917  lr=1.05e-06
+3111.7s 82 [P2 10/15]  acc=0.8570  mF1=0.7348  bal=0.7000  AUC=0.9780  mel=0.594  df=0.455  vasc=0.917  lr=1.00e-05
+3317.9s 83 [P2 11/15]  acc=0.8611  mF1=0.7509  bal=0.7055  AUC=0.9771  mel=0.500  df=0.455  vasc=0.917  lr=9.05e-06
+3524.3s 84 [P2 12/15]  acc=0.8539  mF1=0.7411  bal=0.7421  AUC=0.9759  mel=0.547  df=0.727  vasc=0.917  lr=6.58e-06
+3730.8s 85 [P2 13/15]  acc=0.8550  mF1=0.7575  bal=0.7264  AUC=0.9757  mel=0.575  df=0.636  vasc=0.917  lr=3.52e-06
+3937.2s 86 [P2 14/15]  acc=0.8519  mF1=0.7125  bal=0.6910  AUC=0.9758  mel=0.566  df=0.455  vasc=0.917  lr=1.05e-06
+4143.7s 87 [P2 15/15]  acc=0.8529  mF1=0.7303  bal=0.7019  AUC=0.9763  mel=0.594  df=0.545  vasc=0.917  lr=1.00e-05
+4317.9s 88 
+4317.9s 89 --- E0_baseline FINAL ---
+4317.9s 90 Val          acc=0.8550  mF1=0.7575  bal=0.7264  AUC=0.9757  mel=0.575  df=0.636  vasc=0.917
+4317.9s 91 Test (noTTA) acc=0.8457  mF1=0.7279  bal=0.7012  AUC=0.9719  mel=0.574  df=0.615  vasc=0.733
+4317.9s 92 Test (TTA×5) acc=0.8379  mF1=0.7126  bal=0.6854  AUC=0.9742  mel=0.617  df=0.615  vasc=0.733
+4318.1s 93 WeightedRandomSampler configured.
+4318.1s 94 Sampling power: 0.5
+4318.1s 95 Class sampling weights: [0.0619 0.0498 0.0334 0.1048 0.0335 0.0137 0.0933]
+4318.1s 96 Class counts: [ 261  403  896   91  892 5354  115]
+4318.1s 97 
+4318.1s 98 =================================================================
+4318.1s 99 Experiment: E1_WRS
+4318.1s 100 =================================================================
+4319.6s 101 Phase 1 — frozen backbone  trainable: 11,271 / 87,702,023
+4408.4s 102 [P1 01/5]  acc=0.6895  mF1=0.4453  bal=0.5473  AUC=0.9099  mel=0.519  df=0.182  vasc=0.917  lr=2.71e-04
+4498.1s 103 [P1 02/5]  acc=0.7263  mF1=0.5046  bal=0.5806  AUC=0.9179  mel=0.509  df=0.273  vasc=0.833  lr=1.97e-04
+4588.8s 104 [P1 03/5]  acc=0.7528  mF1=0.5280  bal=0.6085  AUC=0.9247  mel=0.528  df=0.273  vasc=0.917  lr=1.04e-04
+4677.6s 105 [P1 04/5]  acc=0.7171  mF1=0.5007  bal=0.6052  AUC=0.9234  mel=0.594  df=0.273  vasc=0.917  lr=2.96e-05
+4766.4s 106 [P1 05/5]  acc=0.7518  mF1=0.5392  bal=0.6183  AUC=0.9291  mel=0.613  df=0.273  vasc=1.000  lr=1.00e-06
+4766.6s 107 Phase 2 — all layers  trainable: 87,702,023
+4972.2s 108 [P2 01/15]  acc=0.7957  mF1=0.6283  bal=0.7421  AUC=0.9577  mel=0.519  df=0.727  vasc=1.000  lr=9.05e-06
+5177.7s 109 [P2 02/15]  acc=0.8151  mF1=0.7036  bal=0.7672  AUC=0.9697  mel=0.745  df=0.727  vasc=1.000  lr=6.58e-06
+5383.3s 110 [P2 03/15]  acc=0.8396  mF1=0.7431  bal=0.7706  AUC=0.9737  mel=0.585  df=0.727  vasc=1.000  lr=3.52e-06
+5588.9s 111 [P2 04/15]  acc=0.8478  mF1=0.7568  bal=0.7984  AUC=0.9746  mel=0.538  df=0.818  vasc=1.000  lr=1.05e-06
+5794.1s 112 [P2 05/15]  acc=0.8447  mF1=0.7568  bal=0.7915  AUC=0.9747  mel=0.557  df=0.818  vasc=1.000  lr=1.00e-05
+5999.2s 113 [P2 06/15]  acc=0.8539  mF1=0.7642  bal=0.7601  AUC=0.9745  mel=0.557  df=0.636  vasc=1.000  lr=9.05e-06
+6204.2s 114 [P2 07/15]  acc=0.8366  mF1=0.7524  bal=0.7738  AUC=0.9768  mel=0.698  df=0.727  vasc=1.000  lr=6.58e-06
+6408.7s 115 [P2 08/15]  acc=0.8539  mF1=0.7547  bal=0.7487  AUC=0.9762  mel=0.585  df=0.818  vasc=1.000  lr=3.52e-06
+6614.5s 116 [P2 09/15]  acc=0.8519  mF1=0.7869  bal=0.7938  AUC=0.9763  mel=0.670  df=0.818  vasc=0.917  lr=1.05e-06
+6820.3s 117 [P2 10/15]  acc=0.8580  mF1=0.7924  bal=0.7766  AUC=0.9770  mel=0.613  df=0.818  vasc=1.000  lr=1.00e-05
+7026.1s 118 [P2 11/15]  acc=0.8682  mF1=0.7929  bal=0.7700  AUC=0.9773  mel=0.613  df=0.818  vasc=1.000  lr=9.05e-06
+7231.3s 119 [P2 12/15]  acc=0.8570  mF1=0.7920  bal=0.7854  AUC=0.9761  mel=0.642  df=0.818  vasc=1.000  lr=6.58e-06
+7436.5s 120 [P2 13/15]  acc=0.8498  mF1=0.7620  bal=0.7411  AUC=0.9788  mel=0.481  df=0.818  vasc=1.000  lr=3.52e-06
+7642.0s 121 [P2 14/15]  acc=0.8580  mF1=0.7964  bal=0.7814  AUC=0.9775  mel=0.670  df=0.727  vasc=1.000  lr=1.05e-06
+7847.9s 122 [P2 15/15]  acc=0.8662  mF1=0.7912  bal=0.7766  AUC=0.9796  mel=0.660  df=0.818  vasc=0.917  lr=1.00e-05
+7967.7s 123 
+7967.7s 124 --- E1_WRS FINAL ---
+7967.7s 125 Val          acc=0.8580  mF1=0.7964  bal=0.7814  AUC=0.9775  mel=0.670  df=0.727  vasc=1.000
+7967.7s 126 Test (noTTA) acc=0.8311  mF1=0.6961  bal=0.6958  AUC=0.9707  mel=0.635  df=0.462  vasc=0.867
+7967.7s 127 Test (TTA×5) acc=0.8438  mF1=0.7262  bal=0.7170  AUC=0.9739  mel=0.704  df=0.538  vasc=0.800
+7967.9s 128 Class-Balanced Focal Loss configured.
+7967.9s 129 Beta: 0.999  Gamma: 2.0
+7967.9s 130 Effective weights: [0.9388 0.6502 0.3645 2.4792 0.3655 0.2168 1.9851]
+7967.9s 131 
+7967.9s 132 =================================================================
+7967.9s 133 Experiment: E2_focal
+7967.9s 134 =================================================================
+7969.3s 135 Phase 1 — frozen backbone  trainable: 11,271 / 87,702,023
+8059.6s 136 [P1 01/5]  acc=0.5996  mF1=0.3838  bal=0.5160  AUC=0.8803  mel=0.547  df=0.182  vasc=0.917  lr=2.71e-04
+8150.2s 137 [P1 02/5]  acc=0.7283  mF1=0.4657  bal=0.5526  AUC=0.9103  mel=0.509  df=0.182  vasc=0.917  lr=1.97e-04
+8239.1s 138 [P1 03/5]  acc=0.7211  mF1=0.4756  bal=0.5708  AUC=0.9116  mel=0.538  df=0.273  vasc=0.917  lr=1.04e-04
+8328.9s 139 [P1 04/5]  acc=0.7354  mF1=0.5137  bal=0.5719  AUC=0.9156  mel=0.594  df=0.273  vasc=0.833  lr=2.96e-05
+8418.4s 140 [P1 05/5]  acc=0.7416  mF1=0.5000  bal=0.5775  AUC=0.9162  mel=0.538  df=0.273  vasc=0.917  lr=1.00e-06
+8418.4s 141 Phase 2 — all layers  trainable: 87,702,023
+8623.9s 142 [P2 01/15]  acc=0.8059  mF1=0.6160  bal=0.6715  AUC=0.9536  mel=0.434  df=0.364  vasc=1.000  lr=9.05e-06
+8829.4s 143 [P2 02/15]  acc=0.8325  mF1=0.6986  bal=0.7072  AUC=0.9639  mel=0.575  df=0.545  vasc=1.000  lr=6.58e-06
+9034.6s 144 [P2 03/15]  acc=0.8315  mF1=0.6956  bal=0.7168  AUC=0.9658  mel=0.566  df=0.455  vasc=1.000  lr=3.52e-06
+9240.4s 145 [P2 04/15]  acc=0.8366  mF1=0.6959  bal=0.6892  AUC=0.9691  mel=0.547  df=0.545  vasc=0.917  lr=1.05e-06
+9446.0s 146 [P2 05/15]  acc=0.8478  mF1=0.7158  bal=0.7236  AUC=0.9693  mel=0.509  df=0.545  vasc=1.000  lr=1.00e-05
+9651.4s 147 [P2 06/15]  acc=0.8550  mF1=0.7483  bal=0.7527  AUC=0.9683  mel=0.547  df=0.818  vasc=0.917  lr=9.05e-06
+9856.6s 148 [P2 07/15]  acc=0.8447  mF1=0.7260  bal=0.6998  AUC=0.9688  mel=0.443  df=0.636  vasc=1.000  lr=6.58e-06
+10061.7s 149 [P2 08/15]  acc=0.8601  mF1=0.7431  bal=0.7168  AUC=0.9698  mel=0.566  df=0.545  vasc=0.917  lr=3.52e-06
+10267.3s 150 [P2 09/15]  acc=0.8519  mF1=0.7517  bal=0.7462  AUC=0.9700  mel=0.613  df=0.636  vasc=0.917  lr=1.05e-06
+10472.8s 151 [P2 10/15]  acc=0.8519  mF1=0.7281  bal=0.7166  AUC=0.9697  mel=0.566  df=0.545  vasc=0.917  lr=1.00e-05
+10677.4s 152 [P2 11/15]  acc=0.8519  mF1=0.7309  bal=0.7376  AUC=0.9671  mel=0.575  df=0.727  vasc=0.917  lr=9.05e-06
+10882.7s 153 [P2 12/15]  acc=0.8284  mF1=0.7460  bal=0.7340  AUC=0.9668  mel=0.623  df=0.636  vasc=0.917  lr=6.58e-06
+11087.9s 154 [P2 13/15]  acc=0.8468  mF1=0.7516  bal=0.7303  AUC=0.9691  mel=0.585  df=0.636  vasc=0.917  lr=3.52e-06
+11292.7s 155 [P2 14/15]  acc=0.8498  mF1=0.7517  bal=0.7455  AUC=0.9689  mel=0.623  df=0.727  vasc=0.917  lr=1.05e-06
+11497.6s 156 [P2 15/15]  acc=0.8580  mF1=0.7569  bal=0.7651  AUC=0.9677  mel=0.538  df=0.727  vasc=1.000  lr=1.00e-05
+11619.0s 157 
+11619.0s 158 --- E2_focal FINAL ---
+11619.0s 159 Val          acc=0.8580  mF1=0.7569  bal=0.7651  AUC=0.9677  mel=0.538  df=0.727  vasc=1.000
+11619.0s 160 Test (noTTA) acc=0.8408  mF1=0.7425  bal=0.7822  AUC=0.9684  mel=0.522  df=1.000  vasc=0.933
+11619.0s 161 Test (TTA×5) acc=0.8457  mF1=0.7306  bal=0.7488  AUC=0.9712  mel=0.539  df=0.769  vasc=0.933
+11619.0s 162 
+11619.0s 163 ===============================================================================================
+11619.0s 164 COMPARISON TABLE  —  Test set with TTA×5
+11619.0s 165 ===============================================================================================
+11619.0s 166 Experiment                 Accuracy  Macro-F1   Bal-Acc   MEL-Rec    DF-Rec  VASC-Rec Macro-AUC
+11619.0s 167 -----------------------------------------------------------------------------------------------
+11619.0s 168 E0  Baseline                 0.8379    0.7126    0.6854    0.6174    0.6154    0.7333    0.9742
+11619.0s 169 E1  WRS (power=0.5)          0.8438    0.7262    0.7170    0.7043    0.5385    0.8000    0.9739
+11619.0s 170 E2  CB-FocalLoss             0.8457    0.7306    0.7488    0.5391    0.7692    0.9333    0.9712
+11619.0s 171 ===============================================================================================
+11619.0s 172 
+11619.0s 173 Val set (no TTA):
+11619.0s 174 Experiment                 Accuracy  Macro-F1   Bal-Acc   MEL-Rec    DF-Rec  VASC-Rec Macro-AUC
+11619.0s 175 -----------------------------------------------------------------------------------------------
+11619.0s 176 E0  Baseline                 0.8550    0.7575    0.7264    0.5755    0.6364    0.9167    0.9757
+11619.0s 177 E1  WRS (power=0.5)          0.8580    0.7964    0.7814    0.6698    0.7273    1.0000    0.9775
+11619.0s 178 E2  CB-FocalLoss             0.8580    0.7569    0.7651    0.5377    0.7273    1.0000    0.9677
+11619.0s 179 ===============================================================================================
+11619.0s 180 
+11619.0s 181 Improvement vs E0 (Test TTA):
+11619.0s 182 E1  WRS (power=0.5)        mF1=+0.0136  acc=+0.0059  bal_acc=+0.0316  AUC=-0.0003
+11619.0s 183 E2  CB-FocalLoss           mF1=+0.0180  acc=+0.0078  bal_acc=+0.0634  AUC=-0.0030
+11623.4s 184 Traceback (most recent call last):
+11623.4s 185 File "<string>", line 1, in <module>
+11623.4s 186 import sys;import papermill as pm;pm.execute_notebook("__notebook__.ipynb","__notebook__.ipynb",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=43200)
+11623.4s 187 ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+11623.4s 188 File "/usr/local/lib/python3.13/dist-packages/papermill/execute.py", line 131, in execute_notebook
+11623.4s 189 raise_for_execution_errors(nb, output_path)
+11623.4s 190 ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+11623.4s 191 File "/usr/local/lib/python3.13/dist-packages/papermill/execute.py", line 251, in raise_for_execution_errors
+11623.4s 192 raise error
+11623.4s 193 papermill.exceptions.PapermillExecutionError:
+11623.4s 194 ---------------------------------------------------------------------------
+11623.4s 195 Exception encountered at "In [15]":
+11623.4s 196 ---------------------------------------------------------------------------
+11623.4s 197 KeyError                                  Traceback (most recent call last)
+11623.4s 198 /tmp/ipykernel_23/2430546965.py in <cell line: 0>()
+11623.4s 199 29 fig.suptitle('Training Curves — Macro-F1 on Validation Set', fontsize=13, fontweight='bold')
+11623.4s 200 30 for ax, (name, r) in zip(axes, results):
+11623.4s 201 ---> 31     hist  = r[1]['hist']
+11623.4s 202 32     eps   = [h['ep']   for h in hist]
+11623.4s 203 33     mf1s  = [h['mf1']  for h in hist]
+11623.4s 204 
+11623.4s 205 KeyError: 1
+11623.4s 206 
+11625.5s 207 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+11625.5s 208 cells[i][c] = re.sub('\\\\\|', '|', cell)
+11625.6s 209 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+11625.6s 210 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+11626.4s 211 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+11626.5s 212 [NbConvertApp] Writing 222982 bytes to __notebook__.ipynb
+11629.0s 213 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+11629.7s 214 [NbConvertApp] Support files will be in __results___files/
+11629.7s 215 [NbConvertApp] Making directory __results___files
+11629.7s 216 [NbConvertApp] Making directory __results___files
+11629.7s 217 [NbConvertApp] Making directory __results___files
+11629.7s 218 [NbConvertApp] Writing 476676 bytes to __results__.html

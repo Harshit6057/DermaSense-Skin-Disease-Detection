@@ -1,0 +1,257 @@
+7.9s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+7.9s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+7.9s 3 0.00s - to python to disable frozen modules.
+7.9s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+8.5s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+8.5s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+8.5s 7 0.00s - to python to disable frozen modules.
+8.5s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+16.8s 9 Device : cuda
+16.8s 10 GPU    : Tesla T4
+16.8s 11 VRAM   : 15.6 GB
+21.7s 12 Installing build dependencies ... [?25l[?25hdone
+22.1s 13 Getting requirements to build wheel ... [?25l[?25hdone
+22.3s 14 Preparing metadata (pyproject.toml) ... [?25l[?25hdone
+22.9s 15 Building wheel for grad-cam (pyproject.toml) ... [?25l[?25hdone
+24.2s 16 Note: you may need to restart the kernel to use updated packages.
+24.2s 17 Scanning /kaggle/input ...
+24.3s 18 input/
+24.3s 19 datasets/
+24.3s 20 kmader/
+24.4s 21 skin-cancer-mnist-ham10000/
+24.4s 22 HAM10000_metadata.csv
+24.4s 23 hmnist_28_28_L.csv
+24.4s 24 hmnist_28_28_RGB.csv
+24.4s 25 ... (5 files total)
+25.1s 26 HAM10000_images_part_1/
+25.1s 27 ISIC_0024306.jpg
+25.1s 28 ISIC_0024307.jpg
+25.1s 29 ISIC_0024308.jpg
+25.1s 30 ... (5000 files total)
+25.6s 31 HAM10000_images_part_2/
+25.6s 32 ISIC_0029306.jpg
+25.6s 33 ISIC_0029307.jpg
+25.6s 34 ISIC_0029308.jpg
+25.6s 35 ... (5015 files total)
+26.1s 36 ham10000_images_part_1/
+26.1s 37 ISIC_0024306.jpg
+26.1s 38 ISIC_0024307.jpg
+26.1s 39 ISIC_0024308.jpg
+26.1s 40 ... (5000 files total)
+26.6s 41 ham10000_images_part_2/
+26.6s 42 ISIC_0029306.jpg
+26.6s 43 ISIC_0029307.jpg
+26.6s 44 ISIC_0029308.jpg
+26.6s 45 ... (5015 files total)
+27.2s 46 
+27.2s 47 META_CSV  : /kaggle/input/datasets/kmader/skin-cancer-mnist-ham10000/HAM10000_metadata.csv
+27.2s 48 IMG_DIRS  : ['/kaggle/input/datasets/kmader/skin-cancer-mnist-ham10000/HAM10000_images_part_1', '/kaggle/input/datasets/kmader/skin-cancer-mnist-ham10000/HAM10000_images_part_2']
+27.2s 49 Total jpg : 10015
+27.2s 50 Output    : /kaggle/working/dermasense_cvnx2/outputs
+30.6s 51 Dataset: (10015, 7)
+30.6s 52 
+30.6s 53 Class counts:
+30.6s 54 AKIEC    327  ###
+30.6s 55 BCC      514  #####
+30.6s 56 BKL     1099  ##########
+30.6s 57 DF       115  #
+30.6s 58 MEL     1113  ###########
+30.6s 59 NV      6705  ###################################################################
+30.6s 60 VASC     142  #
+30.6s 61 Imbalance ratio: 58x
+31.3s 62 Split sizes (images):
+31.3s 63 train (oversampled)      :  10730  |  akiec:896  bcc:896  bkl:896  df:896  mel:896  nv:5354  vasc:896
+31.3s 64 val                      :    979  |  akiec:33  bcc:58  bkl:98  df:11  mel:106  nv:661  vasc:12
+31.3s 65 test                     :   1024  |  akiec:33  bcc:53  bkl:105  df:13  mel:115  nv:690  vasc:15
+37.8s 66 Train: 10,730  (336 batches)
+37.8s 67 Val  : 979  (31 batches)
+37.8s 68 Test : 1,024  (32 batches)
+37.8s 69 Augmentation train ops: 14
+43.9s 70 ConvNeXt V2 Base  output: (2, 7)  params: 87,702,023
+43.9s 71 Mixup helpers ready.
+43.9s 72 All helpers ready.
+45.7s 73 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+45.7s 74 
+45.7s 75 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+48.8s 76 Model and loss ready.
+48.8s 77 Class weights: [1.135 1.135 1.135 1.135 1.135 0.19  1.135]
+48.9s 78 ============================================================
+48.9s 79 STAGE 1: Head warm-up  (backbone frozen)
+48.9s 80 ============================================================
+48.9s 81 Trainable: 11,271 / 87,702,023
+601.9s 82 [S1 001/10]  loss=1.0351  acc=0.1839  wF1=0.1263  mF1=0.2671  AUC=0.8532  lr=1.00e-03
+867.5s 83 [S1 002/10]  loss=0.9200  acc=0.2339  wF1=0.1755  mF1=0.3050  AUC=0.8719  lr=1.00e-03
+1084.1s 84 [S1 003/10]  loss=0.9131  acc=0.2196  wF1=0.1552  mF1=0.2924  AUC=0.8694  lr=1.00e-03
+1281.0s 85 [S1 004/10]  loss=0.9208  acc=0.2635  wF1=0.2513  mF1=0.3198  AUC=0.8697  lr=1.00e-03
+1466.3s 86 [S1 005/10]  loss=0.8989  acc=0.2033  wF1=0.1573  mF1=0.2736  AUC=0.8776  lr=1.00e-03
+1639.7s 87 [S1 006/10]  loss=0.8817  acc=0.2319  wF1=0.1837  mF1=0.3138  AUC=0.8885  lr=1.00e-03
+1805.0s 88 [S1 007/10]  loss=0.8907  acc=0.2717  wF1=0.2465  mF1=0.3263  AUC=0.8883  lr=1.00e-03
+1965.0s 89 [S1 008/10]  loss=0.8648  acc=0.2298  wF1=0.1575  mF1=0.2831  AUC=0.8792  lr=5.00e-04
+2127.1s 90 [S1 009/10]  loss=0.8526  acc=0.2666  wF1=0.2416  mF1=0.3182  AUC=0.8859  lr=5.00e-04
+2285.4s 91 [S1 010/10]  loss=0.8450  acc=0.2217  wF1=0.1715  mF1=0.3199  AUC=0.8828  lr=5.00e-04
+2285.4s 92 Stage 1 done.
+2285.5s 93 ============================================================
+2285.5s 94 STAGE 2: Progressive unfreeze (last 2 stages + head)
+2285.5s 95 ============================================================
+2285.5s 96 Trainable: 85,522,951
+2513.7s 97 [S2 001/20]  loss=0.7128  acc=0.6323  wF1=0.6679  mF1=0.6086  AUC=0.9371  lr=5.00e-05
+2735.9s 98 [S2 002/20]  loss=0.5545  acc=0.6701  wF1=0.7027  mF1=0.5966  AUC=0.9443  lr=5.00e-05
+2957.5s 99 [S2 003/20]  loss=0.4684  acc=0.7099  wF1=0.7384  mF1=0.6539  AUC=0.9613  lr=5.00e-05
+3180.0s 100 [S2 004/20]  loss=0.4543  acc=0.6466  wF1=0.6832  mF1=0.6570  AUC=0.9599  lr=5.00e-05
+3401.7s 101 [S2 005/20]  loss=0.4116  acc=0.7140  wF1=0.7432  mF1=0.6933  AUC=0.9633  lr=5.00e-05
+3624.1s 102 [S2 006/20]  loss=0.3866  acc=0.6946  wF1=0.7264  mF1=0.6624  AUC=0.9608  lr=5.00e-05
+3845.3s 103 [S2 007/20]  loss=0.3573  acc=0.7263  wF1=0.7535  mF1=0.6849  AUC=0.9597  lr=5.00e-05
+4066.6s 104 [S2 008/20]  loss=0.3394  acc=0.6364  wF1=0.6778  mF1=0.6669  AUC=0.9462  lr=5.00e-05
+4288.7s 105 [S2 009/20]  loss=0.3543  acc=0.7140  wF1=0.7452  mF1=0.6687  AUC=0.9602  lr=5.00e-05
+4510.3s 106 [S2 010/20]  loss=0.3336  acc=0.7712  wF1=0.7879  mF1=0.7004  AUC=0.9599  lr=5.00e-05
+4731.1s 107 [S2 011/20]  loss=0.3185  acc=0.7497  wF1=0.7659  mF1=0.6474  AUC=0.9569  lr=5.00e-05
+4952.5s 108 [S2 012/20]  loss=0.3226  acc=0.7120  wF1=0.7385  mF1=0.6675  AUC=0.9463  lr=5.00e-05
+5174.4s 109 [S2 013/20]  loss=0.3172  acc=0.7630  wF1=0.7812  mF1=0.7061  AUC=0.9507  lr=5.00e-05
+5395.8s 110 [S2 014/20]  loss=0.3030  acc=0.7068  wF1=0.7336  mF1=0.6557  AUC=0.9404  lr=5.00e-05
+5616.8s 111 [S2 015/20]  loss=0.2849  acc=0.7763  wF1=0.7926  mF1=0.7119  AUC=0.9475  lr=5.00e-05
+5837.9s 112 [S2 016/20]  loss=0.2724  acc=0.7610  wF1=0.7797  mF1=0.6969  AUC=0.9505  lr=5.00e-05
+6059.3s 113 [S2 017/20]  loss=0.2650  acc=0.7549  wF1=0.7768  mF1=0.7174  AUC=0.9464  lr=5.00e-05
+6281.1s 114 [S2 018/20]  loss=0.2791  acc=0.7712  wF1=0.7884  mF1=0.6956  AUC=0.9505  lr=5.00e-05
+6502.5s 115 [S2 019/20]  loss=0.2743  acc=0.7692  wF1=0.7857  mF1=0.7058  AUC=0.9358  lr=5.00e-05
+6724.0s 116 [S2 020/20]  loss=0.2566  acc=0.7406  wF1=0.7653  mF1=0.6763  AUC=0.9530  lr=2.50e-05
+6724.0s 117 Stage 2 done.
+6724.0s 118 ============================================================
+6724.0s 119 STAGE 3: Full fine-tune (all layers)
+6724.0s 120 ============================================================
+6724.0s 121 Trainable: 87,702,023
+7015.5s 122 [S3 001/50]  loss=0.2538  acc=0.7906  wF1=0.8043  mF1=0.7043  AUC=0.9500  lr=2.00e-05
+7300.0s 123 [S3 002/50]  loss=0.2526  acc=0.8121  wF1=0.8202  mF1=0.7416  AUC=0.9498  lr=2.00e-05
+7585.5s 124 [S3 003/50]  loss=0.2511  acc=0.8202  wF1=0.8240  mF1=0.7315  AUC=0.9395  lr=2.00e-05
+7869.4s 125 [S3 004/50]  loss=0.2458  acc=0.7538  wF1=0.7781  mF1=0.7338  AUC=0.9262  lr=2.00e-05
+8154.2s 126 [S3 005/50]  loss=0.2283  acc=0.8192  wF1=0.8279  mF1=0.7690  AUC=0.9480  lr=2.00e-05
+8438.2s 127 [S3 006/50]  loss=0.2241  acc=0.7722  wF1=0.7901  mF1=0.7239  AUC=0.9431  lr=2.00e-05
+8722.0s 128 [S3 007/50]  loss=0.2349  acc=0.8080  wF1=0.8160  mF1=0.7572  AUC=0.9373  lr=2.00e-05
+9006.9s 129 [S3 008/50]  loss=0.2438  acc=0.8294  wF1=0.8281  mF1=0.7328  AUC=0.9418  lr=2.00e-05
+9290.3s 130 [S3 009/50]  loss=0.2219  acc=0.8223  wF1=0.8276  mF1=0.7643  AUC=0.9472  lr=2.00e-05
+9574.7s 131 [S3 010/50]  loss=0.2292  acc=0.8212  wF1=0.8196  mF1=0.7320  AUC=0.9441  lr=2.00e-05
+9858.7s 132 [S3 011/50]  loss=0.2170  acc=0.7824  wF1=0.7927  mF1=0.7105  AUC=0.9379  lr=2.00e-05
+10142.8s 133 [S3 012/50]  loss=0.2137  acc=0.8304  wF1=0.8349  mF1=0.7761  AUC=0.9469  lr=2.00e-05
+10426.3s 134 [S3 013/50]  loss=0.2446  acc=0.7926  wF1=0.8043  mF1=0.7100  AUC=0.9343  lr=2.00e-05
+10709.4s 135 [S3 014/50]  loss=0.2232  acc=0.7978  wF1=0.8092  mF1=0.7331  AUC=0.9349  lr=2.00e-05
+10994.4s 136 [S3 015/50]  loss=0.2317  acc=0.8182  wF1=0.8211  mF1=0.7340  AUC=0.9457  lr=2.00e-05
+11278.1s 137 [S3 016/50]  loss=0.1913  acc=0.8304  wF1=0.8302  mF1=0.7385  AUC=0.9302  lr=2.00e-05
+11561.5s 138 [S3 017/50]  loss=0.1922  acc=0.8100  wF1=0.8162  mF1=0.7485  AUC=0.9261  lr=2.00e-05
+11844.9s 139 [S3 018/50]  loss=0.2179  acc=0.8284  wF1=0.8282  mF1=0.7306  AUC=0.9215  lr=1.00e-05
+12128.5s 140 [S3 019/50]  loss=0.1980  acc=0.8233  wF1=0.8252  mF1=0.7369  AUC=0.9290  lr=1.00e-05
+12412.6s 141 [S3 020/50]  loss=0.1845  acc=0.8233  wF1=0.8276  mF1=0.7421  AUC=0.9248  lr=1.00e-05
+12695.8s 142 [S3 021/50]  loss=0.2072  acc=0.8264  wF1=0.8241  mF1=0.7384  AUC=0.9329  lr=1.00e-05
+12979.0s 143 [S3 022/50]  loss=0.1977  acc=0.8294  wF1=0.8312  mF1=0.7553  AUC=0.9334  lr=1.00e-05
+13264.0s 144 [S3 023/50]  loss=0.2045  acc=0.8376  wF1=0.8409  mF1=0.7736  AUC=0.9373  lr=1.00e-05
+13548.1s 145 [S3 024/50]  loss=0.2054  acc=0.8253  wF1=0.8257  mF1=0.7530  AUC=0.9301  lr=1.00e-05
+13832.0s 146 [S3 025/50]  loss=0.1773  acc=0.8325  wF1=0.8269  mF1=0.7559  AUC=0.9158  lr=1.00e-05
+14115.1s 147 [S3 026/50]  loss=0.1688  acc=0.8223  wF1=0.8251  mF1=0.7453  AUC=0.9185  lr=1.00e-05
+14399.5s 148 [S3 027/50]  loss=0.1963  acc=0.8243  wF1=0.8192  mF1=0.7150  AUC=0.9192  lr=1.00e-05
+14683.5s 149 [S3 028/50]  loss=0.1874  acc=0.8458  wF1=0.8423  mF1=0.7678  AUC=0.9207  lr=1.00e-05
+14966.2s 150 [S3 029/50]  loss=0.1801  acc=0.8386  wF1=0.8297  mF1=0.7358  AUC=0.9215  lr=1.00e-05
+15250.4s 151 [S3 030/50]  loss=0.1851  acc=0.8366  wF1=0.8321  mF1=0.7582  AUC=0.9174  lr=1.00e-05
+15533.5s 152 [S3 031/50]  loss=0.1921  acc=0.8294  wF1=0.8300  mF1=0.7702  AUC=0.9388  lr=1.00e-05
+15817.4s 153 [S3 032/50]  loss=0.1918  acc=0.8407  wF1=0.8412  mF1=0.7780  AUC=0.9270  lr=1.00e-05
+16100.4s 154 [S3 033/50]  loss=0.1926  acc=0.8294  wF1=0.8303  mF1=0.7575  AUC=0.9337  lr=1.00e-05
+16383.7s 155 [S3 034/50]  loss=0.1841  acc=0.8355  wF1=0.8338  mF1=0.7657  AUC=0.9251  lr=5.00e-06
+16665.5s 156 [S3 035/50]  loss=0.1496  acc=0.8427  wF1=0.8388  mF1=0.7784  AUC=0.9348  lr=5.00e-06
+16949.3s 157 [S3 036/50]  loss=0.1947  acc=0.8447  wF1=0.8398  mF1=0.7677  AUC=0.9325  lr=5.00e-06
+17232.9s 158 [S3 037/50]  loss=0.1543  acc=0.8407  wF1=0.8370  mF1=0.7565  AUC=0.9313  lr=5.00e-06
+17516.8s 159 [S3 038/50]  loss=0.1923  acc=0.8212  wF1=0.8207  mF1=0.7428  AUC=0.9185  lr=5.00e-06
+17798.5s 160 [S3 039/50]  loss=0.1793  acc=0.8396  wF1=0.8347  mF1=0.7652  AUC=0.9327  lr=5.00e-06
+18081.8s 161 [S3 040/50]  loss=0.1824  acc=0.8376  wF1=0.8321  mF1=0.7594  AUC=0.9326  lr=2.50e-06
+18081.8s 162 Early stop (patience=12)
+18081.8s 163 
+18081.8s 164 Training complete. Best val wF1: 0.84232
+18082.1s 165 =================================================================
+18082.1s 166 EVALUATION RESULTS  (best checkpoint)
+18082.1s 167 =================================================================
+18114.3s 168 
+18114.3s 169 [ Validation Set - No TTA ]
+18114.3s 170 ConvNeXt V2 Base           Acc=0.8458  wF1=0.8423  mF1=0.7678  AUC=0.9207
+18114.3s 171 
+18114.3s 172 === Validation Set ===
+18114.3s 173 precision    recall  f1-score   support
+18114.3s 174 
+18114.3s 175 AKIEC       0.94      0.45      0.61        33
+18114.3s 176 BCC       0.79      0.86      0.83        58
+18114.3s 177 BKL       0.67      0.76      0.71        98
+18114.3s 178 DF       1.00      0.73      0.84        11
+18114.3s 179 MEL       0.57      0.51      0.54       106
+18114.3s 180 NV       0.91      0.93      0.92       661
+18114.3s 181 VASC       0.86      1.00      0.92        12
+18114.3s 182 
+18114.3s 183 accuracy                           0.85       979
+18114.3s 184 macro avg       0.82      0.75      0.77       979
+18114.3s 185 weighted avg       0.85      0.85      0.84       979
+18114.3s 186 
+18241.4s 187 
+18241.4s 188 [ Test Set - No TTA ]
+18241.4s 189 ConvNeXt V2 Base           Acc=0.8271  wF1=0.8279  mF1=0.7268  AUC=0.9312
+18241.4s 190 
+18241.4s 191 === Test Set (No TTA) ===
+18241.4s 192 precision    recall  f1-score   support
+18241.4s 193 
+18241.4s 194 AKIEC       0.71      0.52      0.60        33
+18241.4s 195 BCC       0.67      0.79      0.72        53
+18241.4s 196 BKL       0.64      0.72      0.68       105
+18241.4s 197 DF       0.89      0.62      0.73        13
+18241.4s 198 MEL       0.58      0.58      0.58       115
+18241.4s 199 NV       0.92      0.90      0.91       690
+18241.4s 200 VASC       0.87      0.87      0.87        15
+18241.4s 201 
+18241.4s 202 accuracy                           0.83      1024
+18241.4s 203 macro avg       0.75      0.71      0.73      1024
+18241.4s 204 weighted avg       0.83      0.83      0.83      1024
+18241.4s 205 
+18241.4s 206 
+18241.4s 207 Running TTA (7 passes) on test set ...
+18371.1s 208 
+18371.1s 209 [ Test Set - With TTA ]
+18371.1s 210 ConvNeXt V2 Base (TTA)     Acc=0.8340  wF1=0.8347  mF1=0.7518  AUC=0.9425
+18371.1s 211 
+18371.1s 212 === Test Set (TTA) ===
+18371.1s 213 precision    recall  f1-score   support
+18371.1s 214 
+18371.1s 215 AKIEC       0.69      0.61      0.65        33
+18371.1s 216 BCC       0.65      0.77      0.71        53
+18371.1s 217 BKL       0.65      0.70      0.67       105
+18371.1s 218 DF       1.00      0.69      0.82        13
+18371.1s 219 MEL       0.62      0.60      0.61       115
+18371.1s 220 NV       0.92      0.91      0.91       690
+18371.1s 221 VASC       0.93      0.87      0.90        15
+18371.1s 222 
+18371.1s 223 accuracy                           0.83      1024
+18371.1s 224 macro avg       0.78      0.74      0.75      1024
+18371.1s 225 weighted avg       0.84      0.83      0.83      1024
+18371.1s 226 
+18371.1s 227 
+18371.1s 228 90% target: not yet
+18371.1s 229 Test acc (TTA) = 0.8340  wF1 = 0.8347
+18448.4s 230 Grad-CAM saved.
+18448.6s 231 ======================================================================
+18448.6s 232 FINAL SUMMARY  -  ConvNeXt V2 Base  (HAM10000)
+18448.6s 233 ======================================================================
+18448.6s 234 Split                   Accuracy       wF1       mF1       AUC
+18448.6s 235 ----------------------------------------------------------------------
+18448.6s 236 Validation (no TTA)       0.8458    0.8423    0.7678    0.9207
+18448.6s 237 Test (no TTA)             0.8271    0.8279    0.7268    0.9312
+18448.6s 238 Test (TTA x7)             0.8340    0.8347    0.7518    0.9425
+18448.6s 239 ======================================================================
+18448.6s 240 
+18448.6s 241 90% accuracy target: not yet
+18448.6s 242 Checkpoint : /kaggle/working/dermasense_cvnx2/outputs/convnextv2/convnextv2_best.pth
+18448.6s 243 Figures    : /kaggle/working/dermasense_cvnx2/outputs/figures
+18454.5s 244 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+18454.5s 245 cells[i][c] = re.sub('\\\\\|', '|', cell)
+18454.7s 246 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+18454.7s 247 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+18455.5s 248 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+18455.6s 249 [NbConvertApp] Writing 3150115 bytes to __notebook__.ipynb
+18458.1s 250 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+18458.9s 251 [NbConvertApp] Support files will be in __results___files/
+18458.9s 252 [NbConvertApp] Making directory __results___files
+18458.9s 253 [NbConvertApp] Making directory __results___files
+18458.9s 254 [NbConvertApp] Making directory __results___files
+18458.9s 255 [NbConvertApp] Making directory __results___files
+18458.9s 256 [NbConvertApp] Making directory __results___files
+18458.9s 257 [NbConvertApp] Writing 483941 bytes to __results__.html
