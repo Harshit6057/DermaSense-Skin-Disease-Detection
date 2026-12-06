@@ -1,0 +1,48 @@
+# Local environments and generated Python files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Secrets and machine-specific configuration
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+secrets.toml
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+
+# Model weights and exported model artifacts (too large for GitHub)
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.onnx
+models/*
+!models/.gitkeep
+
+# Local datasets and archives
+data/
+datasets/
+outputs/
+runs/
+checkpoints/
+artifacts/
+*.zip
+
+# Temporary/editor files
+*.tmp
+*.log
+~$*
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
